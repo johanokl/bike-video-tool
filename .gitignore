@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tools/
+.stabilize/
+*.egg-info/
+build/
+dist/
+*.stabilized.mkv
+*.stabilized.mp4
+*.stabilize-part.*
